@@ -1,0 +1,131 @@
+{
+  "historical": [
+    {
+      "year": 2018,
+      "stream": "Engineering",
+      "cutoff": 185.2
+    },
+    {
+      "year": 2019,
+      "stream": "Engineering",
+      "cutoff": 187.5
+    },
+    {
+      "year": 2020,
+      "stream": "Engineering",
+      "cutoff": 186.3
+    },
+    {
+      "year": 2021,
+      "stream": "Engineering",
+      "cutoff": 189
+    },
+    {
+      "year": 2022,
+      "stream": "Engineering",
+      "cutoff": 190.4
+    },
+    {
+      "year": 2023,
+      "stream": "Engineering",
+      "cutoff": 191.7
+    },
+    {
+      "year": 2018,
+      "stream": "Medical",
+      "cutoff": 196.2
+    },
+    {
+      "year": 2019,
+      "stream": "Medical",
+      "cutoff": 197
+    },
+    {
+      "year": 2020,
+      "stream": "Medical",
+      "cutoff": 195.8
+    },
+    {
+      "year": 2021,
+      "stream": "Medical",
+      "cutoff": 198.5
+    },
+    {
+      "year": 2022,
+      "stream": "Medical",
+      "cutoff": 199.1
+    },
+    {
+      "year": 2023,
+      "stream": "Medical",
+      "cutoff": 200
+    }
+  ],
+  "colleges": [
+    {
+      "name": "Neon Institute of Technology",
+      "min": 195,
+      "max": 210
+    },
+    {
+      "name": "Glow Engineering College",
+      "min": 185,
+      "max": 195
+    },
+    {
+      "name": "Starlight College of Engineering",
+      "min": 175,
+      "max": 185
+    },
+    {
+      "name": "Aurora Medical College",
+      "min": 195,
+      "max": 210
+    },
+    {
+      "name": "BioGlow Institute",
+      "min": 185,
+      "max": 195
+    },
+    {
+      "name": "Community Tech College",
+      "min": 160,
+      "max": 175
+    }
+  ],
+  "saved": [
+    {
+      "physics": 97,
+      "chemistry": 89,
+      "mathsOrBio": 100,
+      "stream": "Engineering",
+      "board": "State",
+      "category": "General",
+      "cutoff": 193,
+      "note": "Saved from frontend",
+      "timestamp": "2025-12-06T11:46:00.299Z"
+    },
+    {
+      "physics": 97,
+      "chemistry": 89,
+      "mathsOrBio": 100,
+      "stream": "Engineering",
+      "board": "State",
+      "category": "General",
+      "cutoff": 193,
+      "note": "Saved from frontend",
+      "timestamp": "2025-12-06T11:46:00.524Z"
+    },
+    {
+      "physics": 97,
+      "chemistry": 89,
+      "mathsOrBio": 100,
+      "stream": "Engineering",
+      "board": "State",
+      "category": "General",
+      "cutoff": 193,
+      "note": "Saved from frontend",
+      "timestamp": "2025-12-06T11:46:01.424Z"
+    }
+  ]
+}
